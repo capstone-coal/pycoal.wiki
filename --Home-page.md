@@ -1,4 +1,3 @@
-//Home page
 # Basic information
 * **Project:** [COAL - Coal and Open-pit surface mining impacts on American Lands](http://eecs.oregonstate.edu/capstone/cs/capstone.cgi?project=299)
 * **Instructors:** Kevin McGrath, Kirsten Winters
