@@ -1,0 +1,7 @@
+# Update for 2016-10-20 by Taylor Alexander Brown
+
+This week we read up on literature provided by the client, continued to figure out the tools we use for collaboration including GitHub and Google Apps, and met to discuss the science and technology that will be relevant to our work.
+
+The literature we reviewed included information on LANDSAT imagery and data processing, a description of the [effects of mining in the Amazon](http://visibleearth.nasa.gov/view.php?id=78629), a case study about [mineral mapping with imaging spectroscopy](http://speclab.cr.usgs.gov/PAPERS/ray.mine.1.1998/ray.mine.avproc.html), and [a short documentary](https://www.youtube.com/watch?v=oFKq9v7MAE4) on the world's largest mines. A software tool we are investigating is the Python library [scikit-spectra](http://hugadams.github.io/scikit-spectra/) which is described in a [research paper](http://openresearchsoftware.metajnl.com/articles/10.5334/jors.bs/). We are also identified the [USGS Digital Spectral Library 06](http://speclab.cr.usgs.gov/spectral.lib06/) as a likely data source for our project.
+
+Shortly after meeting with the client to discuss these resources and collaboration tools, we met with our TA to make introductions and go over basic expectations. At the time of this writing we are still having technical issues posting the blog, so Heidi, Xiaomei, and I are using a repository on my personal GitHub while we troubleshoot.
