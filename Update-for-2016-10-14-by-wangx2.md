@@ -1,0 +1,1 @@
+During the first week, after I receive my project assignment, I meet with my teammates and get to know each other. We didn't have the chance to meet our client until a later time during the week two. Before that, we couldn't have many things done. Also, we do not have access to wiki until the end of the week three, that is why this is post late.
