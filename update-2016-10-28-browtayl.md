@@ -1,0 +1,3 @@
+# Update for 2016-10-28 by Taylor Alexander Brown
+
+This week the team submitted the final Problem Statement and merged it into our repository. I used the Problem Statement and conversations with team members to create the initial version of the Requirements document. We met with the client and went through the document and discussed other action items to take care of. Afterwards we had our usual meeting with the TA. I created a skeleton of the website, set up a GitHub project management board for the team to try out, and finished the rough draft of the Requirements document for submission. We may use the service Overleaf to collaborate on our LaTeX documents.
