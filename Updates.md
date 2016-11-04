@@ -13,7 +13,8 @@
 * [2016-10-14](update-2016-10-14-heidiaclayton)
 * [2016-10-20](update-2016-10-20-heidiaclayton)
 * [2016-10-28](update-2016-10-28-heidiaclayton)
-* [2016-10-28](update-2016-11-04-heidiaclayton)
+* [2016-11-04](update-2016-11-04-heidiaclayton)
+
 ### Taylor Alexander Brown
 
 * [2016-10-14](update-2016-10-14-browtayl)
