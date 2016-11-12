@@ -15,6 +15,7 @@
 * [2016-10-20](update-2016-10-20-heidiaclayton)
 * [2016-10-28](update-2016-10-28-heidiaclayton)
 * [2016-11-04](update-2016-11-04-heidiaclayton)
+* [2016-11-11](update-2016-11-11-heidiaclayton)
 
 ### Taylor Alexander Brown
 
