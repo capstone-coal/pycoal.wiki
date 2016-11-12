@@ -22,3 +22,4 @@
 * [2016-10-20](update-2016-10-20-browtayl)
 * [2016-10-28](update-2016-10-28-browtayl)
 * [2016-11-04](update-2016-11-04-browtayl)
+* [2016-11-11](update-2016-11-11-browtayl)
