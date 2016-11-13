@@ -1,0 +1,1 @@
+This week, we start to work on the technique review. With the help of Taylor, I discussed the method of Github pull request on Tuesday. The client meeting is cancelled this week, so we didn't talk much new about the project. But our group meet to talk about the tech review on Friday and set each section.
