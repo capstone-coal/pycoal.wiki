@@ -10,7 +10,7 @@ The following is a recommended Mudrod Github workflow for collaborative software
  4. `master` is our main branch which should always be stable
  5. log an issue in the [coal issue tracker](https://github.com/capstone-coal/coal/issues).  Please use [labels](https://help.github.com/articles/applying-labels-to-issues-and-pull-requests/) to classify your issue. If you need a new label to be created then please state this in your issue description. 
  6. create a branch in your local repo which tracks master in upstream. The branch name should reflect the issue number you created above e.g. [COAL-1](https://github.com/capstone-coal/coal/issues/1) ```git checkout -b COAL-1 upstream/master```
- 7. make the changes in your branch & commit - with commit message please! e.g. ```git commit -m "COAL-1 Initial code import... blah blah blah"```
+ 7. make the changes in your branch & commit - with commit message please! e.g. ```git commit -m "COAL-1 add drafts of project statement and report"```
  8. synchronize your changes with upstream: ```git push upstream COAL-1```
  9. now would be a good time to lint your code... TODO
  10. within GitHub, create a Pull Request from COAL-1 into master ... at this point, you might assign the Pull Request to someone else to check before merging
