@@ -14,3 +14,6 @@ GitHub Pages documentation:
 
 Style:
 * http://getbootstrap.com/
+
+Content:
+* condense the material in our LaTeX documents
