@@ -12,8 +12,12 @@ GitHub Pages documentation:
 * https://pages.github.com/
 (See Jekyll links for possible blog platform)
 
+Jekyll:
+* https://help.github.com/articles/using-jekyll-as-a-static-site-generator-with-github-pages/
+
 Style:
 * http://getbootstrap.com/
+* http://veithen.github.io/2015/03/26/jekyll-bootstrap.html (Using Bootstrap on top of Jekyll)
 
 Content:
 * condense the material in our LaTeX documents
