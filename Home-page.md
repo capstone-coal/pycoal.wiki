@@ -13,5 +13,5 @@
 
 **Developers:**
 * [Xiaomei Wang]()
-* [Tylor Brown]()
+* [Taylor Alexander Brown]()
 * [Heidi Clayton]()
