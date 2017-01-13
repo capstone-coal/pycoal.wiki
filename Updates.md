@@ -38,10 +38,10 @@
 ## Winter 2017
 
 ### Xiaomei Wang
-* [2017-01-14](10-13-2016-Xiaomei)
+* [2017-01-13](01-13-2017-Xiaomei)
 
 ### Heidi Ann Clayton
-* [2017-01-14](10-13-2016-heidiaclayton)
+* [2017-01-13](01-13-2017-heidiaclayton)
 
 ### Taylor Alexander Brown
-* [2017-01-14](10-13-2016-browtayl)
+* [2017-01-13](01-13-2017-browtayl)
