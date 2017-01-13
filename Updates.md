@@ -34,3 +34,14 @@
 * [2016-11-18](update-2016-11-18-browtayl)
 * [2016-11-25](update-2016-11-25-browtayl)
 * [2016-12-02](update-2016-12-02-browtayl)
+
+## Winter 2017
+
+### Xiaomei Wang
+* [2011-01-14](10-13-2016-Xiaomei)
+
+### Heidi Ann Clayton
+* [2011-01-14](10-13-2016-heidiaclayton)
+
+### Taylor Alexander Brown
+* [2011-01-14](10-13-2016-browtayl)
