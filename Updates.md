@@ -38,7 +38,7 @@
 ## Winter 2017
 
 ### Xiaomei Wang
-* [2017-01-13](01-13-2017-Xiaomei)
+* [2017-01-13](1-13-2017-Xiaomei)
 
 ### Heidi Ann Clayton
 * [2017-01-13](01-13-2017-heidiaclayton)
