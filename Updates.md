@@ -48,8 +48,10 @@
 * [2017-01-13](01-13-2017-heidiaclayton)
 * [2017-01-20](01-20-2017-heidiaclayton)
 * [2017-01-27](01-27-2017-heidiaclayton)
+* [2017-02-03](02-03-2017-heidiaclayton)
 
 ### Taylor Alexander Brown
 * [2017-01-13](01-13-2017-browtayl)
 * [2017-01-20](01-20-2017-browtayl)
 * [2017-01-27](01-27-2017-browtayl)
+* [2017-02-03](02-03-2017-browtayl)
