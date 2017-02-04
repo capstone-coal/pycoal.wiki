@@ -6,3 +6,4 @@ Refer to the following pages for more information:
 * [Free and Open Source Software Resources](FOSS)
 * [Git Resources](Git-Resources)
 * [Website Resources](Website-Resources)
+* [Mineral Classification](Mineral-Classification)
