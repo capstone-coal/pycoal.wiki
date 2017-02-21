@@ -7,3 +7,4 @@ Refer to the following pages for more information:
 * [Git Resources](Git-Resources)
 * [Website Resources](Website-Resources)
 * [Mineral Classification](Mineral-Classification)
+* [Release Process](Release)
