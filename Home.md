@@ -1,7 +1,7 @@
 Welcome to the coal wiki!
 
 Refer to the following pages for more information:
-* [COAL Development HOWTO](Mudrod-Development-Workflow)
+* [COAL Development HOWTO](PyCOAL-Development-Workflow)
 * [Updates](Updates)
 * [Free and Open Source Software Resources](FOSS)
 * [Git Resources](Git-Resources)
