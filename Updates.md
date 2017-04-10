@@ -74,3 +74,12 @@
 * [2017-03-03](03-03-2017-browtayl)
 * [2017-03-10](03-10-2017-browtayl)
 * [2017-03-17](03-17-2017-browtayl)
+
+## Spring 2017
+
+### Xiaomei Wang
+
+### Heidi Ann Clayton
+
+### Taylor Alexander Brown
+* [2017-04-07](04-07-2017-browtayl)
