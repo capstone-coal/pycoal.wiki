@@ -80,6 +80,7 @@
 ### Xiaomei Wang
 
 ### Heidi Ann Clayton
+* [2017-04-07](04-07-2017-heidiaclayton)
 
 ### Taylor Alexander Brown
 * [2017-04-07](04-07-2017-browtayl)
