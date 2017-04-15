@@ -1,0 +1,1 @@
+This week I worked on mineral classification tests. I had a bit of trouble extracting sub-images but I figured it out. Taylor finished a working draft of mining identification and Xiaomei is set to work on the research paper. I will be finishing up tests and then working on ASTER implementation. We are set for a 0.2 release.
