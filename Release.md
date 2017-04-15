@@ -48,4 +48,39 @@ To update the package on conda-forge, fork our [feedstock repo](https://github.c
 
 # Conclusion
 
-If all went well, you've successfully released PyCOAL.
+If all went well, you've successfully released PyCOAL. Please announce the release to the following channels
+```
+TO: Coal-capstone coal-capstone@googlegroups.com, AVIRIS_Exp_Coord@jpl.nasa.gov, rog@jpl.nasa.gov, sarah.r.lundeen@jpl.nasa.gov
+```
+Additionally, release the announcement at the following URL
+```
+https://aviris.jpl.nasa.gov/ask/index.php
+```
+Email template below...
+```
+TOPIC: [ANNOUNCEMENT] Pycoal ${version} Released
+
+Hi Folks,
+
+We are happy to announce release and immediate availability of Pycoal [0] ${version}.
+
+What is Pycoal?
+A Python toolkit for characterizing Coal and Open-pit surface mining impacts on American Lands http://capstone-coal.github.io/. 
+
+How can I install Pycoal?
+Pycoal is available through the Pip package manager, more information can be found at [1].
+
+Community and Development
+Please report any issues to the Pycoal issue tracker at [2].
+
+License
+Pycoal is licensed permissively under the Apache License v2.0, more information can be found at [3].
+
+Best
+Lewis
+
+[0] https://github.com/capstone-coal/pycoal/
+[1] https://github.com/capstone-coal/pycoal/#installation
+[2] https://github.com/capstone-coal/pycoal/#community-and-development
+[3] https://github.com/capstone-coal/pycoal/#license
+```
