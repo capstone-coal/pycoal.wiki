@@ -4,7 +4,7 @@ The following document should be followed for anyone wishing to release PyCOAL.
 
 ## Update setup.py and Docs conf.py
 
-Ensure that [_version variable within setup.py](https://github.com/capstone-coal/pycoal/blob/master/setup.py#L42), [version and release variables within conf.py](https://github.com/capstone-coal/pycoal/blob/master/docs/source/conf.py#L71-L74) and [version constant in pycoal/__init__.py](https://github.com/capstone-coal/pycoal/blob/master/pycoal/__init__.py#L1) indicate the version you intend to release. Note, this needs to contain semantic versioning e.g. 0.2.0
+Ensure that [_version variable within `setup.py`](https://github.com/capstone-coal/pycoal/blob/master/setup.py#L42), [version and release variables within `conf.py`](https://github.com/capstone-coal/pycoal/blob/master/docs/source/conf.py#L71-L74) and [version constant in `pycoal/__init__.py`](https://github.com/capstone-coal/pycoal/blob/master/pycoal/__init__.py#L1) indicate the version you intend to release. Note, this needs to contain semantic versioning e.g. 0.2.0
 
 ## Create a Tag for the Release
 Create a tag with the following command
