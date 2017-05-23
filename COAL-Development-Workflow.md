@@ -1,11 +1,11 @@
-# PyCOAL Development HOWTO
+# COAL Development HOWTO
 
 # How to work with us on Github
-The following is a recommended PyCOAL Github workflow for collaborative software development:
+The following is a recommended COAL Github workflow for collaborative software development:
 
-##Creating a Pull Request
- 1. create a local copy of the PyCOAL repo ```git clone https://github.com/capstone-coal/pycoal.git```
- 2. configure remotes on local - specify the PyCOAL repo remote as 'upstream': ```git remote add upstream https://github.com/capstone-coal/pycoal.git```
+## Creating a Pull Request
+ 1. create a local copy of the COAL repo ```git clone https://github.com/capstone-coal/pycoal.git```
+ 2. configure remotes on local - specify the COAL repo remote as 'upstream': ```git remote add upstream https://github.com/capstone-coal/pycoal.git```
  3. fetch the branches and their respective commits from the upstream repository: ```git fetch upstream```
  4. `master` is our main branch which should always be stable
  5. log an issue in the [coal issue tracker](https://github.com/capstone-coal/pycoal/issues).  Please use [labels](https://help.github.com/articles/applying-labels-to-issues-and-pull-requests/) to classify your issue. If you need a new label to be created then please state this in your issue description. 
