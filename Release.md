@@ -52,7 +52,7 @@ If you have not already done so, you should also add your github username to the
 
 # Conclusion
 
-If all went well, you've successfully released COAL. Please announce the release to the following channels
+If all went well, you've successfully released COAL. Please make as many announcements as you can. The following channels can be used, please add to these as you see fit. As release manager, you should create a blog post for the announcement. An example can be see at https://capstone-coal.github.io/2017/06/08/release.html. This can be used in the release announcement(s).
 ```
 TO: Coal-capstone coal-capstone@googlegroups.com, AVIRIS_Exp_Coord@jpl.nasa.gov, rog@jpl.nasa.gov, sarah.r.lundeen@jpl.nasa.gov
 ```
@@ -60,31 +60,4 @@ Additionally, release the announcement at the following URL
 ```
 https://aviris.jpl.nasa.gov/ask/index.php
 ```
-Email template below...
-```
-TOPIC: [ANNOUNCEMENT] COAL ${version} Released
 
-Hi Folks,
-
-We are happy to announce release and immediate availability of COAL [0] ${version}.
-
-What is COAL?
-A Python toolkit for characterizing Coal and Open-pit surface mining impacts on American Lands http://capstone-coal.github.io/. 
-
-How can I install COAL?
-The Python COAL package `pycoal` is available through the Pip package manager, more information can be found at [1].
-
-Community and Development
-Please report any issues to the COAL issue tracker at [2].
-
-License
-COAL is licensed permissively under the Apache License v2.0, more information can be found at [3].
-
-Best
-Lewis
-
-[0] https://github.com/capstone-coal/pycoal/
-[1] https://github.com/capstone-coal/pycoal/#installation
-[2] https://github.com/capstone-coal/pycoal/#community-and-development
-[3] https://github.com/capstone-coal/pycoal/#license
-```
