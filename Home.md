@@ -2,8 +2,7 @@ Welcome to the coal wiki!
 
 Refer to the following pages for more information:
 * [COAL Development HOWTO](PyCOAL-Development-Workflow)
-* [Updates](Updates)
-* [Free and Open Source Software Resources](FOSS)
+* [2016-2017 Capstone Weekly Updates](Updates)
 * [Git Resources](Git-Resources)
 * [Website Resources](Website-Resources)
 * [Mineral Classification](Mineral-Classification)
