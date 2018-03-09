@@ -1,7 +1,7 @@
 Welcome to the COAL wiki!
 
 Refer to the following pages for more information:
-* [COAL Development HOWTO](PyCOAL-Development-Workflow)
+* [COAL Development HOWTO](COAL-Development-Workflow)
 * [2016-2017 Capstone Weekly Updates](Updates)
 * [Git Resources](Git-Resources)
 * [Website Resources](Website-Resources)
