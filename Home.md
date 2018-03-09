@@ -1,4 +1,4 @@
-Welcome to the coal wiki!
+Welcome to the COAL wiki!
 
 Refer to the following pages for more information:
 * [COAL Development HOWTO](PyCOAL-Development-Workflow)
